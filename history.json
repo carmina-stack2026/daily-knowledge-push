@@ -160,5 +160,11 @@
     "title": "嫦娥奔月",
     "category": "myth",
     "date": "2026-12-28"
+  },
+  {
+    "id": "custom_011",
+    "title": "感恩节火鸡：普利茅斯的丰收",
+    "category": "custom",
+    "date": "2026-12-29"
   }
 ]
