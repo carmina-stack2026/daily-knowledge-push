@@ -172,5 +172,11 @@
     "title": "火鸟的传说",
     "category": "myth",
     "date": "2026-12-30"
+  },
+  {
+    "id": "custom_002",
+    "title": "端午吃粽子：屈原投江",
+    "category": "custom",
+    "date": "2026-12-31"
   }
 ]
